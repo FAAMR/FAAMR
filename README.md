@@ -8,8 +8,8 @@
 
 ## Featured Projects
 
-### 🎓 Graduation Project — Multi-Agent Arabic Voice Soft-Skills Simulator *(In Progress · Private Team Repo)*
-An end-to-end voice-based multi-agent simulation pipeline built with **LangGraph**, **LangChain**, **Groq (`llama-3.1-8b-instant`)**, and **TTS/STT (`gTTS`, `Bark`)**. *(Currently in active development — continuously iterating and adding new features.)*
+### 🎓 Graduation Project — Multi-Agent Arabic Voice Soft-Skills Simulator *(Active · Productionizing for Real-World Use · Private Team Repo)*
+An end-to-end voice-based multi-agent simulation pipeline built with **LangGraph**, **LangChain**, **Groq (`llama-3.1-8b-instant`)**, and **TTS/STT (`gTTS`, `Bark`)**. Following graduation, our team is actively refining and scaling the system for real-world deployment.
 - **Architecture:** Orchestrates stateful nodes (`memory_init` → `stt` → `emotion` → `difficulty` → Egyptian-Arabic character agents → `tts` → `memory_save`) to simulate realistic social-interaction training scenarios.
 - **My Contributions:** Implemented turn-taking speaking flags across agents and TTS to prevent overlapping dialogue, built short-term chat cache and persistent user emotion/level memory, and managed project dependencies.
 
