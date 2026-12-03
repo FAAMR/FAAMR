@@ -8,10 +8,10 @@
 
 ## Featured Projects
 
-### 🎓 Graduation Project — Multi-Agent Arabic Voice Soft-Skills Simulator *(Active · Productionizing for Real-World Use · Private Team Repo)*
-An end-to-end voice-based multi-agent simulation pipeline built with **LangGraph**, **LangChain**, **Groq (`llama-3.1-8b-instant`)**, and **TTS/STT (`gTTS`, `Bark`)**. Following graduation, our team is actively refining and scaling the system for real-world deployment.
-- **Architecture:** Orchestrates stateful nodes (`memory_init` → `stt` → `emotion` → `difficulty` → Egyptian-Arabic character agents → `tts` → `memory_save`) to simulate realistic social-interaction training scenarios.
-- **My Contributions:** Implemented turn-taking speaking flags across agents and TTS to prevent overlapping dialogue, built short-term chat cache and persistent user emotion/level memory, and managed project dependencies.
+### 🏆 Belong — VR & AI Assistive System for Autism Inclusion *(2nd Place Graduation Project · Actively Scaling for Real-World Use · Private Team Repo)*
+A VR & AI assistive system designed to support autism inclusion through interactive, adaptive Arabic voice conversations and social-interaction scenarios. Following graduation (2nd Place award), our team is actively refining and scaling the system for real-world deployment.
+- **AI Architecture:** Multi-agent conversational pipeline built with **LangGraph** and **LangChain**, combining speech interaction, emotion & difficulty adaptation, character-driven dialogue, and persistent progress memory.
+- **My Contributions:** Implemented turn-taking synchronization across agents and audio output to prevent overlapping dialogue, built short-term conversation context and long-term emotion/progress tracking, and maintained the multi-agent backend workflow.
 
 ### 📚 EduVerse — Arabic Educational Storytelling AI Backend *(Private Team Repo)*
 A production-oriented AI storytelling backend for **Unity** built with **FastAPI**, **LangGraph**, **Groq (Llama 4 Scout Vision + Llama 3.3 70B)**, **OpenAI TTS**, and **SQLAlchemy**.
