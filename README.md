@@ -8,8 +8,8 @@
 
 ## Featured Projects
 
-### 🏆 Belong — VR & AI Assistive System for Autism Inclusion *(2nd Place Graduation Project · Actively Scaling for Real-World Use · Private Team Repo)*
-A VR & AI assistive system designed to support autism inclusion through interactive, adaptive Arabic voice conversations and social-interaction scenarios. Following graduation (2nd Place award), our team is actively refining and scaling the system for real-world deployment.
+### 🏆 Belong — VR & AI Assistive System for Autism Inclusion *(2nd Place Nationally · Private Team Repo)*
+A VR & AI assistive system designed to support autism inclusion through interactive, adaptive Arabic voice conversations and social-interaction scenarios—**achieving 2nd place nationally out of 47 teams and earning official recognition from the Minister of Communications and Information Technology**. Following graduation, our team is actively refining and scaling the system for real-world deployment.
 - **AI Architecture:** Multi-agent conversational pipeline built with **LangGraph** and **LangChain**, combining speech interaction, emotion & difficulty adaptation, character-driven dialogue, and persistent progress memory.
 - **My Contributions:** Implemented turn-taking synchronization across agents and audio output to prevent overlapping dialogue, built short-term conversation context and long-term emotion/progress tracking, and maintained the multi-agent backend workflow.
 
